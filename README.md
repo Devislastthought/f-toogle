@@ -8,18 +8,18 @@ A simple FAQ toggle page built with HTML, CSS, and jQuery.
 
 ```
 faq-toggle/
-├── index.html    → page structure and FAQ content
-├── style.css     → styling and layout
-└── script.js     → jQuery toggle logic
+index.html    → page structure and FAQ content
+style.css     → styling and layout
+script.js     → jQuery toggle logic
 ```
 
 ---
 
 ## How to Run
 
-1. Unzip the folder
-2. Open `index.html` in your browser
-3. Click any question to show or hide the answer
+
+1. Open `index.html` in your browser
+2. Click any question to show or hide the answer
 
 No server needed — it runs straight in the browser.
 
