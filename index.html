@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ Toggle Page</title>
+
+  <!-- Load jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Our CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Frequently Asked Questions</h1>
+  <p>Click a question to show or hide the answer.</p>
+
+  <!-- FAQ Item 1 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      What is jQuery? <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      jQuery is a JavaScript library that makes it easier to select elements,
+      handle events, animate things, and make AJAX requests.
+    </div>
+  </div>
+
+  <!-- FAQ Item 2 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      How do I include jQuery? <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      Add a script tag in your HTML that links to the jQuery CDN before your
+      own JavaScript code runs.
+    </div>
+  </div>
+
+  <!-- FAQ Item 3 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      What does $(document).ready() do? <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      It waits for the whole page to load before running your jQuery code,
+      so all the HTML elements are available to select.
+    </div>
+  </div>
+
+  <!-- FAQ Item 4 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      What is method chaining? <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      Chaining lets you call multiple jQuery methods on the same element in
+      one line, like: $('#box').html('Hi').css('color', 'blue').fadeIn(500);
+    </div>
+  </div>
+
+  <!-- Our JavaScript file -->
+  <script src="script.js"></script>
+
+</body>
+</html>
